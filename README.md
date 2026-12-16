@@ -73,3 +73,10 @@ assets/js/site.js
 ```
 
 All links are relative, so the site works as a GitHub project site without changes.
+
+
+## 20th-century update (December 2026)
+
+The portfolio now includes `twentieth-century-essay.html`, `twentieth-century-art.html`, and `twentieth-century-music.html`. The homepage navigation and credits page have been updated. See `IMAGE-GUIDE.md` to add appropriately licensed photos.
+
+This ZIP includes the **previously created video** and original stylesheets; preserve any additional personal image files in your local repo before replacing anything.

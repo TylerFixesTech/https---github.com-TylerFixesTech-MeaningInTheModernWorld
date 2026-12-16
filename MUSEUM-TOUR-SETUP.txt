@@ -1,0 +1,29 @@
+VIRTUAL MUSEUM TOUR UPDATE — December 2026
+
+This ZIP contains an updated copy of the original portfolio plus:
+ - virtual-museum-tour.html
+ - assets/css/tour.css
+ - assets/images/museum-tour-poster.jpg
+ - assets/video/beyond-the-sword-tour.mp4 (compressed to ~52 MB)
+ - updated index.html and assets/css/home.css for a homepage link
+
+IMPORTANT: You have added more artwork images since the original ZIP was made.
+Do NOT replace your whole current GitHub repository with this ZIP, as that could overwrite your updated pages.
+
+IN VS CODE
+1. Copy virtual-museum-tour.html into the root of your EXISTING site folder.
+2. Copy assets/css/tour.css into your EXISTING assets/css/ folder.
+3. Copy assets/images/museum-tour-poster.jpg into assets/images/.
+4. Create assets/video/ and copy beyond-the-sword-tour.mp4 into that folder.
+5. Open the updated index.html from this ZIP and your existing index.html side by side. If you haven't modified your original homepage, you can replace it; otherwise just copy the museum tour navigation link and featured tour section into your current homepage.
+6. Append the .tour-home-feature CSS section from this ZIP's assets/css/home.css to your existing home.css, rather than overwriting other changes.
+7. Preview index.html and virtual-museum-tour.html locally.
+8. Push via VS Code terminal:
+   git add .
+   git commit -m "Add virtual museum tour"
+   git push
+9. Visit https://tylerfixestech.github.io/MeaningInTheModernWorld/virtual-museum-tour.html
+
+NOTE: GitHub has a 100 MiB single-file upload limit. The original video (~241 MiB) is too large. Use this compressed file instead (~52 MiB), which is below the limit.
+
+The video remains HTML5 MP4, playable inside the site, with no external video hosting needed.
